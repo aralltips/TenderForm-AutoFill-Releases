@@ -1,12 +1,12 @@
 {
-  "version": "2.9.1",
+  "version": "2.9.2",
   "date": "2026-08-01",
-  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.1.zip",
+  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.2.zip",
   "page": "https://github.com/aralltips/TenderForm-AutoFill-Releases",
   "ownerOnly": "false",
   "news": [
-    "🐞 কাস্টমার-প্যাকেজে এক-ক্লিক আপডেটার (.cmd) ছিল না — যোগ হয়েছে",
-    "🆕 popup-এই জানাবে নতুন ভার্সন এসেছে",
-    "তালিকা থেকে ভুল বসা বন্ধ (Pen ≠ Pencil)"
+    "🐞 e-PG2-4/e-PG3A-5 স্পেক-ফর্মে ঘর সরে যেত — Country ও Make/Brand ফাঁকা থাকত, সব লেখা Full-spec-এ ঢুকত। এখন ঠিক।",
+    "🏷️ PE-র স্পেক-লেখা থেকেই ব্র্যান্ড ও দেশ বোঝে (Canon→Japan, Haier→China …)",
+    "📋 আইটেম-তালিকা এখন ১৬/১৬ সারিতে নিখুঁত মেলে (ভেতরের টেবিলের স্ক্রিপ্ট-টেক্সট আর পড়ে না)"
   ]
 }
