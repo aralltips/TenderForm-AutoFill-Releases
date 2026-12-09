@@ -1,12 +1,12 @@
 {
-  "version": "2.9.2",
-  "date": "2026-08-01",
-  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.2.zip",
+  "version": "2.9.3",
+  "date": "2026-12-09",
+  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.3.zip",
   "page": "https://github.com/aralltips/TenderForm-AutoFill-Releases",
   "ownerOnly": "false",
   "news": [
-    "🐞 e-PG2-4/e-PG3A-5 স্পেক-ফর্মে ঘর সরে যেত — Country ও Make/Brand ফাঁকা থাকত, সব লেখা Full-spec-এ ঢুকত। এখন ঠিক।",
-    "🏷️ PE-র স্পেক-লেখা থেকেই ব্র্যান্ড ও দেশ বোঝে (Canon→Japan, Haier→China …)",
-    "📋 আইটেম-তালিকা এখন ১৬/১৬ সারিতে নিখুঁত মেলে (ভেতরের টেবিলের স্ক্রিপ্ট-টেক্সট আর পড়ে না)"
+    "💸 নতুন: Discount Form (Related Services) — শতাংশ লিখলেই কথায় বসে (7.5 → Seven Point Five)",
+    "🐞 e-PG2-4/e-PG3A-5 স্পেক-ফর্মে Country ও Make/Brand আর ফাঁকা থাকে না",
+    "🏷️ PE-র লেখা থেকেই ব্র্যান্ড ও দেশ বোঝে · 📋 আইটেম-তালিকা ১৬/১৬ নিখুঁত"
   ]
 }
