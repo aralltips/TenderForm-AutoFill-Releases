@@ -1,12 +1,12 @@
 {
-  "version": "2.9.4",
-  "date": "2026-12-09",
-  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.4.zip",
+  "version": "2.9.5",
+  "date": "2026-08-01",
+  "zipUrl": "https://raw.githubusercontent.com/aralltips/TenderForm-AutoFill-Releases/main/TenderForm-AutoFill-v2.9.5.zip",
   "page": "https://github.com/aralltips/TenderForm-AutoFill-Releases",
   "ownerOnly": "false",
   "news": [
-    "🔄 আপডেট-ব্যানারে নতুন \"আবার দেখুন\" বাটন — পুরোনো তথ্য আটকে থাকলে এক চাপেই নতুন করে আনবে",
-    "🔗 আপডেট লিংক কাজ না করলে (404) এখন Drive পেজে নিয়ে যায় — কাস্টমার আর আটকায় না",
-    "💸 Discount Form · 🐞 e-PG2-4/e-PG3A-5 ঘর-সরে-যাওয়া — আগের সব ফিক্স অটুট"
+    "💬 প্যাকেজ কিনতে বা নবায়ন করতে সরাসরি WhatsApp-এ যোগাযোগ",
+    "📝 মতামত, সমস্যার কথা ও নতুন ফিচারের অনুরোধ WhatsApp-এ পাঠানোর সুবিধা",
+    "🔑 লাইসেন্সের মেয়াদ শেষ হলেও অ্যাক্টিভেশন স্ক্রিন থেকে যোগাযোগ করা যাবে"
   ]
 }
